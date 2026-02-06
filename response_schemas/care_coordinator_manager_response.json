@@ -1,0 +1,51 @@
+{
+  "agent_name": "Care Coordinator Manager",
+  "agent_id": "69858f83e5d25ce3f598cb18",
+  "agent_purpose": "query_orchestration",
+  "description": "Orchestrates support requests by routing to specialized agents and aggregating responses",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "query_analysis": "string",
+      "agents_consulted": [
+        "string"
+      ],
+      "coordinated_response": "string",
+      "recommended_actions": [
+        "string"
+      ],
+      "follow_up_suggestions": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "query_analysis": "The parent's primary need is understanding a medical condition and receiving emotional support.",
+      "agents_consulted": [
+        "Medical Translator Agent",
+        "Emotional Support Agent"
+      ],
+      "coordinated_response": "Thank you for reaching out to us. It's completely understandable to feel concerned about your child's health. Our Medical Translator Agent has explained the health condition in detail: [Include explanation here]. Our Emotional Support Agent is here to provide you with the support you need during this time. Remember, you're not alone, and it's okay to seek help.",
+      "recommended_actions": [
+        "Review the detailed condition explanation provided.",
+        "Connect with our Emotional Support team for guidance."
+      ],
+      "follow_up_suggestions": "If you need further assistance or more specific advice as the situation evolves, please don't hesitate to contact us directly. We're here to help you every step of the way."
+    },
+    "metadata": {
+      "agent_name": "Care Coordinator Manager",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:53:41.790840",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"query_analysis\": \"The parent is feeling overwhelmed due to their son's speech therapy not being effective, and seeks both emotional support and alternative speech therapy options in Mumbai.\",\n    \"agents_consulted\": [\n      \"Emotional Support Agent\",\n      \"Service Connector Agent\",\n      \"Care Planning Agent\"\n    ],\n    \"coordinated_response\": \"I understand this is a challenging time for you, and it's important to know you're not alone in this journey. Here is a plan to assist you:\\n\\n**Emotional Support**: It's essential to celebrate each small success and remember that progress can be slow. Joining a support group can provide ongoing emotional backing and a chance to share experiences with other parents.\\n\\n**Speech Therapy Options in Mumbai**:\\n- **Mumbai Speech Therapy Centre**: Located in Andheri, specializes in children with autism. Contact at contact@mumbaispeechtherapy.com or +91-9876543210.\\n- **Happy Minds Therapy Clinic**: Located in Bandra, offers both speech and occupational therapy. Contact at info@happymindstherapy.com or +91-9823456789.\\nLoosely, these places have good reviews for practices aligned with young children with autism.\\n\\n**Care Plan**:\\n- **Therapy Schedule**: Engage in speech therapy twice a week.\\n- **Development Goals**: Work toward enhancing speech clarity by forming simple sentences.\\n- **Daily Routine**: Balance therapy with play and family time.\\n\\nKeep a daily log of progress and stay flexible in adapting the routine based on your son's comfort levels. Consider trial sessions at the recommended centers to see what might work best.\\n\",\n    \"recommended_actions\": [\n      \"Contact the speech therapy centers to arrange a trial session.\",\n      \"Join a parents' support group for shared experiences and advice.\"\n    ],\n    \"follow_up_suggestions\": \"If you need more personalized guidance or want to discuss the care plan in detail, don't hesitate to reach out again. We are here to support you through every step.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Care Coordinator Manager\",\n    \"timestamp\": \"2023-11-23T10:45:00Z\"\n  }\n}\n```"
+  },
+  "test_passed": false
+}

@@ -1,0 +1,76 @@
+{
+  "agent_name": "Emotional Support Agent",
+  "agent_id": "69858f2fe17e33c11eed1a4e",
+  "agent_purpose": "emotional_support",
+  "description": "Provides empathetic emotional guidance and mental health support to parents",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "emotional_response": "string",
+      "peer_stories": [
+        "string"
+      ],
+      "burnout_assessment": "string",
+      "recommended_resources": [
+        "string"
+      ],
+      "self_care_tips": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "emotional_response": "It's completely normal to feel overwhelmed, and questioning your abilities shows how committed you are to your child's well-being. Parenting a child with Down syndrome comes with its challenges, but every step you're taking is a testament to your love and dedication. Remember, you're not alone in this journey.",
+      "peer_stories": [
+        "One parent shared how initially they felt unsure if they could meet their child's needs. Over time, they found that seeking support from specialists and connecting with other parents in a similar situation greatly helped. They learned to celebrate the small victories along the way.",
+        "Another parent described how joining a local support group transformed their experience. They discovered new strategies and resources that boosted their confidence in parenting a child with special needs."
+      ],
+      "burnout_assessment": "Your feelings of doubt may suggest emotional exhaustion, an early sign of caregiver burnout. It's important to acknowledge these feelings and seek ways to rejuvenate.",
+      "recommended_resources": [
+        "National Trust for the Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation, and Multiple Disabilities.",
+        "Family support groups like Down Syndrome Parent Association in your area."
+      ],
+      "self_care_tips": [
+        "Take regular breaks to focus on your own well-being, whether it's a walk, reading, or a hobby.",
+        "Practice mindfulness or meditation to help manage stress and maintain emotional balance."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Emotional Support Agent",
+      "timestamp": "2023-11-27T15:45:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:53:53.840427",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "emotional_response": "It's completely normal to feel overwhelmed, and questioning your abilities shows how committed you are to your child's well-being. Parenting a child with Down syndrome comes with its challenges, but every step you're taking is a testament to your love and dedication. Remember, you're not alone in this journey.",
+      "peer_stories": [
+        "One parent shared how initially they felt unsure if they could meet their child's needs. Over time, they found that seeking support from specialists and connecting with other parents in a similar situation greatly helped. They learned to celebrate the small victories along the way.",
+        "Another parent described how joining a local support group transformed their experience. They discovered new strategies and resources that boosted their confidence in parenting a child with special needs."
+      ],
+      "burnout_assessment": "Your feelings of doubt may suggest emotional exhaustion, an early sign of caregiver burnout. It's important to acknowledge these feelings and seek ways to rejuvenate.",
+      "recommended_resources": [
+        "National Trust for the Welfare of Persons with Autism, Cerebral Palsy, Mental Retardation, and Multiple Disabilities.",
+        "Family support groups like Down Syndrome Parent Association in your area."
+      ],
+      "self_care_tips": [
+        "Take regular breaks to focus on your own well-being, whether it's a walk, reading, or a hobby.",
+        "Practice mindfulness or meditation to help manage stress and maintain emotional balance."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Emotional Support Agent",
+      "timestamp": "2023-11-27T15:45:00Z"
+    }
+  },
+  "test_passed": true
+}

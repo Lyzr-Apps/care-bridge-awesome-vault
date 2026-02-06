@@ -1,0 +1,42 @@
+{
+  "agent_name": "Service Connector Agent",
+  "agent_id": "69858f49c613a65b3c41949c",
+  "test_message": "I need to find a verified occupational therapist in Bangalore who specializes in sensory processing disorder.",
+  "expected_purpose": "service",
+  "timestamp": "2026-02-06T06:54:00.177766",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "recommended_providers": [
+        {
+          "name": "Dr. Anjali Rai",
+          "type": "Occupational Therapy",
+          "location": "Bangalore",
+          "credentials": "MOT, RCI Licensed",
+          "specialization": "Sensory Processing Disorder",
+          "contact": "dranjalirai@example.com, +91-9876543210",
+          "estimated_cost": "\u20b91500-\u20b92000 per session"
+        },
+        {
+          "name": "Sensory Pathways Clinic",
+          "type": "Occupational Therapy Center",
+          "location": "Bangalore",
+          "credentials": "Certified Therapists",
+          "specialization": "Pediatric Occupational Therapy, Sensory Integration",
+          "contact": "info@sensorypathways.in, +91-8765432109",
+          "estimated_cost": "\u20b91000-\u20b91500 per session"
+        }
+      ],
+      "total_matches": "2",
+      "search_criteria": "Occupational therapist specializing in sensory processing disorder in Bangalore",
+      "additional_notes": "Both providers come highly recommended with expertise in sensory processing. Consider contacting them to discuss availability and specific needs."
+    },
+    "metadata": {
+      "agent_name": "Service Connector Agent",
+      "timestamp": "2023-10-07T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"recommended_providers\": [\n      {\n        \"name\": \"Dr. Anjali Rai\",\n        \"type\": \"Occupational Therapy\",\n        \"location\": \"Bangalore\",\n        \"credentials\": \"MOT, RCI Licensed\",\n        \"specialization\": \"Sensory Processing Disorder\",\n        \"contact\": \"dranjalirai@example.com, +91-9876543210\",\n        \"estimated_cost\": \"\u20b91500-\u20b92000 per session\"\n      },\n      {\n        \"name\": \"Sensory Pathways Clinic\",\n        \"type\": \"Occupational Therapy Center\",\n        \"location\": \"Bangalore\",\n        \"credentials\": \"Certified Therapists\",\n        \"specialization\": \"Pediatric Occupational Therapy, Sensory Integration\",\n        \"contact\": \"info@sensorypathways.in, +91-8765432109\",\n        \"estimated_cost\": \"\u20b91000-\u20b91500 per session\"\n      }\n    ],\n    \"total_matches\": \"2\",\n    \"search_criteria\": \"Occupational therapist specializing in sensory processing disorder in Bangalore\",\n    \"additional_notes\": \"Both providers come highly recommended with expertise in sensory processing. Consider contacting them to discuss availability and specific needs.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Service Connector Agent\",\n    \"timestamp\": \"2023-10-07T12:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,178 @@
+{
+  "agent_name": "Care Planning Agent",
+  "agent_id": "69858f63a791e6e318b8df26",
+  "agent_purpose": "care_planning",
+  "description": "Creates comprehensive personalized care plans for children with special needs",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "care_plan_overview": "string",
+      "therapy_schedule": {
+        "weekly_sessions": [
+          "string"
+        ],
+        "priority_therapies": [
+          "string"
+        ]
+      },
+      "developmental_goals": [
+        {
+          "goal": "string",
+          "timeframe": "string",
+          "milestones": [
+            "string"
+          ]
+        }
+      ],
+      "daily_routine": {
+        "morning": [
+          "string"
+        ],
+        "afternoon": [
+          "string"
+        ],
+        "evening": [
+          "string"
+        ]
+      },
+      "tracking_recommendations": "string",
+      "family_support_tips": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "care_plan_overview": "This care plan is designed for a 7-year-old child with ADHD, balancing therapy, school activities, and structured routines to support developmental progress and manage symptoms effectively.",
+      "therapy_schedule": {
+        "weekly_sessions": [
+          "Occupational Therapy, 2 times per week, 45 minutes",
+          "Behavioral Therapy, 1 time per week, 60 minutes"
+        ],
+        "priority_therapies": [
+          "Occupational Therapy",
+          "Behavioral Therapy"
+        ]
+      },
+      "developmental_goals": [
+        {
+          "goal": "Improve focus during tasks",
+          "timeframe": "3-6 months",
+          "milestones": [
+            "Complete one task with minimal distractions",
+            "Follow a two-step instruction"
+          ]
+        },
+        {
+          "goal": "Enhance social skills",
+          "timeframe": "6-12 months",
+          "milestones": [
+            "Engage in group play",
+            "Initiate conversation with peers"
+          ]
+        }
+      ],
+      "daily_routine": {
+        "morning": [
+          "Wake up and morning hygiene routine",
+          "Breakfast with focus on protein-rich foods",
+          "15 minutes of physical activity",
+          "School preparation and transportation"
+        ],
+        "afternoon": [
+          "Attend school (include breaks and focus-enhancing activities)",
+          "Lunch with balanced nutrition",
+          "Return from school and wind down with a quiet reading time"
+        ],
+        "evening": [
+          "Complete homework with breaks as needed",
+          "Outdoor play or physical activity for 30 minutes",
+          "Dinner and family time",
+          "Calming bedtime routine, including storytime"
+        ]
+      },
+      "tracking_recommendations": "Maintain a daily journal to track focus levels, social interactions, and any notable behaviors. Adjust goals based on monthly evaluation of progress and feedback from therapists.",
+      "family_support_tips": [
+        "Create a visual schedule for predictability",
+        "Ensure consistent sleep schedule",
+        "Involve in family decision-making to enhance participation and confidence"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Care Planning Agent",
+      "timestamp": "2023-11-25T13:45:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:54:09.087564",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "care_plan_overview": "This care plan is designed for a 7-year-old child with ADHD, balancing therapy, school activities, and structured routines to support developmental progress and manage symptoms effectively.",
+      "therapy_schedule": {
+        "weekly_sessions": [
+          "Occupational Therapy, 2 times per week, 45 minutes",
+          "Behavioral Therapy, 1 time per week, 60 minutes"
+        ],
+        "priority_therapies": [
+          "Occupational Therapy",
+          "Behavioral Therapy"
+        ]
+      },
+      "developmental_goals": [
+        {
+          "goal": "Improve focus during tasks",
+          "timeframe": "3-6 months",
+          "milestones": [
+            "Complete one task with minimal distractions",
+            "Follow a two-step instruction"
+          ]
+        },
+        {
+          "goal": "Enhance social skills",
+          "timeframe": "6-12 months",
+          "milestones": [
+            "Engage in group play",
+            "Initiate conversation with peers"
+          ]
+        }
+      ],
+      "daily_routine": {
+        "morning": [
+          "Wake up and morning hygiene routine",
+          "Breakfast with focus on protein-rich foods",
+          "15 minutes of physical activity",
+          "School preparation and transportation"
+        ],
+        "afternoon": [
+          "Attend school (include breaks and focus-enhancing activities)",
+          "Lunch with balanced nutrition",
+          "Return from school and wind down with a quiet reading time"
+        ],
+        "evening": [
+          "Complete homework with breaks as needed",
+          "Outdoor play or physical activity for 30 minutes",
+          "Dinner and family time",
+          "Calming bedtime routine, including storytime"
+        ]
+      },
+      "tracking_recommendations": "Maintain a daily journal to track focus levels, social interactions, and any notable behaviors. Adjust goals based on monthly evaluation of progress and feedback from therapists.",
+      "family_support_tips": [
+        "Create a visual schedule for predictability",
+        "Ensure consistent sleep schedule",
+        "Involve in family decision-making to enhance participation and confidence"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Care Planning Agent",
+      "timestamp": "2023-11-25T13:45:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,65 @@
+{
+  "agent_name": "Medical Translator Agent",
+  "agent_id": "69858f19c613a65b3c419499",
+  "agent_purpose": "medical_translation",
+  "description": "Translates medical terminology and provides accessible information about special needs conditions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "simplified_explanation": "string",
+      "key_points": [
+        "string"
+      ],
+      "next_steps": "string",
+      "resources": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "simplified_explanation": "Cerebral palsy spastic diplegia is a condition that affects the muscles and movement of the legs more than the arms. 'Spastic' means that the muscles tend to be tight and stiff, making movement difficult. 'Diplegia' means that it impacts two similar areas on both sides of the body, commonly the legs.",
+      "key_points": [
+        "Cerebral palsy (CP) is a group of disorders that affect balance, movement, and muscle tone.",
+        "Spastic diplegia primarily affects leg movements, causing muscle tightness and difficulty in walking."
+      ],
+      "next_steps": "Consult with a pediatric neurologist or a specialist who can develop a treatment plan that may include physical therapy, occupational therapy, and possibly medications to help manage muscle tightness.",
+      "resources": [
+        "https://www.cerebralpalsy.org/about-cerebral-palsy/types-and-forms/spastic-diplegia",
+        "https://www.cdc.gov/ncbddd/cp/facts.html"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Medical Translator Agent",
+      "timestamp": "2023-10-17T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T06:53:47.143095",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "simplified_explanation": "Cerebral palsy spastic diplegia is a condition that affects the muscles and movement of the legs more than the arms. 'Spastic' means that the muscles tend to be tight and stiff, making movement difficult. 'Diplegia' means that it impacts two similar areas on both sides of the body, commonly the legs.",
+      "key_points": [
+        "Cerebral palsy (CP) is a group of disorders that affect balance, movement, and muscle tone.",
+        "Spastic diplegia primarily affects leg movements, causing muscle tightness and difficulty in walking."
+      ],
+      "next_steps": "Consult with a pediatric neurologist or a specialist who can develop a treatment plan that may include physical therapy, occupational therapy, and possibly medications to help manage muscle tightness.",
+      "resources": [
+        "https://www.cerebralpalsy.org/about-cerebral-palsy/types-and-forms/spastic-diplegia",
+        "https://www.cdc.gov/ncbddd/cp/facts.html"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Medical Translator Agent",
+      "timestamp": "2023-10-17T10:00:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,73 @@
+{
+  "agent_name": "Care Planning Agent",
+  "agent_id": "69858f63a791e6e318b8df26",
+  "test_message": "Create a daily care plan for my 7-year-old with ADHD including therapy sessions, school routine, and activities.",
+  "expected_purpose": "planning",
+  "timestamp": "2026-02-06T06:54:09.087040",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "care_plan_overview": "This care plan is designed for a 7-year-old child with ADHD, balancing therapy, school activities, and structured routines to support developmental progress and manage symptoms effectively.",
+      "therapy_schedule": {
+        "weekly_sessions": [
+          "Occupational Therapy, 2 times per week, 45 minutes",
+          "Behavioral Therapy, 1 time per week, 60 minutes"
+        ],
+        "priority_therapies": [
+          "Occupational Therapy",
+          "Behavioral Therapy"
+        ]
+      },
+      "developmental_goals": [
+        {
+          "goal": "Improve focus during tasks",
+          "timeframe": "3-6 months",
+          "milestones": [
+            "Complete one task with minimal distractions",
+            "Follow a two-step instruction"
+          ]
+        },
+        {
+          "goal": "Enhance social skills",
+          "timeframe": "6-12 months",
+          "milestones": [
+            "Engage in group play",
+            "Initiate conversation with peers"
+          ]
+        }
+      ],
+      "daily_routine": {
+        "morning": [
+          "Wake up and morning hygiene routine",
+          "Breakfast with focus on protein-rich foods",
+          "15 minutes of physical activity",
+          "School preparation and transportation"
+        ],
+        "afternoon": [
+          "Attend school (include breaks and focus-enhancing activities)",
+          "Lunch with balanced nutrition",
+          "Return from school and wind down with a quiet reading time"
+        ],
+        "evening": [
+          "Complete homework with breaks as needed",
+          "Outdoor play or physical activity for 30 minutes",
+          "Dinner and family time",
+          "Calming bedtime routine, including storytime"
+        ]
+      },
+      "tracking_recommendations": "Maintain a daily journal to track focus levels, social interactions, and any notable behaviors. Adjust goals based on monthly evaluation of progress and feedback from therapists.",
+      "family_support_tips": [
+        "Create a visual schedule for predictability",
+        "Ensure consistent sleep schedule",
+        "Involve in family decision-making to enhance participation and confidence"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Care Planning Agent",
+      "timestamp": "2023-11-25T13:45:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"care_plan_overview\": \"This care plan is designed for a 7-year-old child with ADHD, balancing therapy, school activities, and structured routines to support developmental progress and manage symptoms effectively.\",\n    \"therapy_schedule\": {\n      \"weekly_sessions\": [\n        \"Occupational Therapy, 2 times per week, 45 minutes\",\n        \"Behavioral Therapy, 1 time per week, 60 minutes\"\n      ],\n      \"priority_therapies\": [\n        \"Occupational Therapy\",\n        \"Behavioral Therapy\"\n      ]\n    },\n    \"developmental_goals\": [\n      {\n        \"goal\": \"Improve focus during tasks\",\n        \"timeframe\": \"3-6 months\",\n        \"milestones\": [\n          \"Complete one task with minimal distractions\",\n          \"Follow a two-step instruction\"\n        ]\n      },\n      {\n        \"goal\": \"Enhance social skills\",\n        \"timeframe\": \"6-12 months\",\n        \"milestones\": [\n          \"Engage in group play\",\n          \"Initiate conversation with peers\"\n        ]\n      }\n    ],\n    \"daily_routine\": {\n      \"morning\": [\n        \"Wake up and morning hygiene routine\",\n        \"Breakfast with focus on protein-rich foods\",\n        \"15 minutes of physical activity\",\n        \"School preparation and transportation\"\n      ],\n      \"afternoon\": [\n        \"Attend school (include breaks and focus-enhancing activities)\",\n        \"Lunch with balanced nutrition\",\n        \"Return from school and wind down with a quiet reading time\"\n      ],\n      \"evening\": [\n        \"Complete homework with breaks as needed\",\n        \"Outdoor play or physical activity for 30 minutes\",\n        \"Dinner and family time\",\n        \"Calming bedtime routine, including storytime\"\n      ]\n    },\n    \"tracking_recommendations\": \"Maintain a daily journal to track focus levels, social interactions, and any notable behaviors. Adjust goals based on monthly evaluation of progress and feedback from therapists.\",\n    \"family_support_tips\": [\n      \"Create a visual schedule for predictability\",\n      \"Ensure consistent sleep schedule\",\n      \"Involve in family decision-making to enhance participation and confidence\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Care Planning Agent\",\n    \"timestamp\": \"2023-11-25T13:45:00Z\"\n  }\n}"
+}

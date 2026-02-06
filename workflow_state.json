@@ -1,0 +1,69 @@
+{
+  "workflow_name": "SaathiCare Platform",
+  "workflow_description": "Post-adoption support platform for parents of children with special needs in India",
+  "created_at": "2026-02-06",
+  "manager_agent": {
+    "agent_id": "69858f83e5d25ce3f598cb18",
+    "name": "Care Coordinator Manager",
+    "type": "manager",
+    "description": "Orchestrates support requests by analyzing query intent and routing to specialized agents"
+  },
+  "sub_agents": [
+    {
+      "agent_id": "69858f19c613a65b3c419499",
+      "name": "Medical Translator Agent",
+      "type": "sub-agent",
+      "description": "Translates complex medical diagnoses into accessible language",
+      "has_knowledge_base": true,
+      "rag_id": "69858f0b60cd1fd2d988d905",
+      "rag_name": "medicalinformationkbc7bl"
+    },
+    {
+      "agent_id": "69858f2fe17e33c11eed1a4e",
+      "name": "Emotional Support Agent",
+      "type": "sub-agent",
+      "description": "Provides empathetic emotional guidance and mental health support",
+      "has_knowledge_base": true,
+      "rag_id": "69858f0b60cd1fd2d988d907",
+      "rag_name": "parentstorieskbfzzw"
+    },
+    {
+      "agent_id": "69858f49c613a65b3c41949c",
+      "name": "Service Connector Agent",
+      "type": "sub-agent",
+      "description": "Searches and recommends verified service providers",
+      "has_knowledge_base": true,
+      "rag_id": "69858f0bde7de278e55d2860",
+      "rag_name": "providerdirectorykb5ix5"
+    },
+    {
+      "agent_id": "69858f63a791e6e318b8df26",
+      "name": "Care Planning Agent",
+      "type": "sub-agent",
+      "description": "Creates personalized post-adoption care plans",
+      "has_knowledge_base": false
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69858f0b60cd1fd2d988d905",
+      "rag_name": "medicalinformationkbc7bl",
+      "name": "medical_information_kb",
+      "description": "Medical information about special needs conditions, diagnoses, treatments, and developmental milestones"
+    },
+    {
+      "rag_id": "69858f0b60cd1fd2d988d907",
+      "rag_name": "parentstorieskbfzzw",
+      "name": "parent_stories_kb",
+      "description": "Peer parent stories, emotional support resources, and mental health guidance"
+    },
+    {
+      "rag_id": "69858f0bde7de278e55d2860",
+      "rag_name": "providerdirectorykb5ix5",
+      "name": "provider_directory_kb",
+      "description": "Verified directory of therapists, specialists, caregivers, and support services"
+    }
+  ],
+  "total_agents": 5,
+  "architecture": "manager-subagent"
+}
